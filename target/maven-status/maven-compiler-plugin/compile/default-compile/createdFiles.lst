@@ -1,7 +1,0 @@
-com\docsyncer\DocEntry.class
-com\docsyncer\WarningLogger.class
-com\docsyncer\DocSyncer.class
-com\docsyncer\DocEntry$Type.class
-com\docsyncer\JavaSourceScanner.class
-com\docsyncer\ReadmeGenerator.class
-com\docsyncer\JavadocExtractor.class
