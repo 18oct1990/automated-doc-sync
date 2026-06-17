@@ -41,6 +41,11 @@ public final class DocEntry {
     /** Returns the raw Javadoc text with leading asterisks stripped. */
     public String getJavadoc() { return javadoc; }
 
+     /** Prints the raw Javadoc text with leading asterisks stripped. */
+    public void printJavadoc() {  
+        System.out.println(javadoc);
+    }
+
     @Override
     public String toString() {
         return "DocEntry{type=" + type + ", className='" + className
